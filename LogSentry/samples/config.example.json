@@ -1,0 +1,9 @@
+{
+  "threshold": 4,
+  "window": 5,
+  "work_hours": "06-22",
+  "disabled_rules": [],
+  "blocklist": [
+    "203.0.113.99"
+  ]
+}

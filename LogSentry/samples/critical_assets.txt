@@ -1,0 +1,2 @@
+# Hosts whose alerts deserve a higher score
+192.0.2.10

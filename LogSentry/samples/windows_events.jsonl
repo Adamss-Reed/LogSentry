@@ -1,0 +1,9 @@
+{"TimeCreated": "2026-11-10T13:00:00Z", "EventID": 4625, "Computer": "WIN-DC01", "EventData": {"TargetUserName": "svc_backup", "IpAddress": "198.51.100.77"}}
+{"TimeCreated": "2026-11-10T13:00:07Z", "EventID": 4625, "Computer": "WIN-DC01", "EventData": {"TargetUserName": "svc_backup", "IpAddress": "198.51.100.77"}}
+{"TimeCreated": "2026-11-10T13:00:14Z", "EventID": 4625, "Computer": "WIN-DC01", "EventData": {"TargetUserName": "svc_backup", "IpAddress": "198.51.100.77"}}
+{"TimeCreated": "2026-11-10T13:00:21Z", "EventID": 4625, "Computer": "WIN-DC01", "EventData": {"TargetUserName": "svc_backup", "IpAddress": "198.51.100.77"}}
+{"TimeCreated": "2026-11-10T13:00:28Z", "EventID": 4625, "Computer": "WIN-DC01", "EventData": {"TargetUserName": "svc_backup", "IpAddress": "198.51.100.77"}}
+{"TimeCreated": "2026-11-10T13:00:35Z", "EventID": 4625, "Computer": "WIN-DC01", "EventData": {"TargetUserName": "svc_backup", "IpAddress": "198.51.100.77"}}
+{"TimeCreated": "2026-11-10T13:01:00Z", "EventID": 4624, "Computer": "WIN-DC01", "EventData": {"TargetUserName": "svc_backup", "IpAddress": "198.51.100.77", "LogonType": 3}}
+{"TimeCreated": "2026-11-10T13:01:30Z", "EventID": 4732, "Computer": "WIN-DC01", "EventData": {"TargetUserName": "svc_backup", "IpAddress": "-", "GroupName": "Administrators"}}
+{"TimeCreated": "2026-11-10T13:30:00Z", "EventID": 4624, "Computer": "WIN-DC01", "EventData": {"TargetUserName": "alice", "IpAddress": "198.51.100.51", "LogonType": 2}}

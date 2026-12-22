@@ -1,0 +1,7 @@
+timestamp,src_ip,dst_ip,event_type,request,label
+2026-11-10T09:05:00Z,198.51.100.23,192.0.2.10,http_request,GET /index.html,benign
+2026-11-10T09:05:01Z,198.51.100.23,192.0.2.10,http_request,GET /assets/site.css,benign
+2026-11-10T09:05:02Z,198.51.100.23,192.0.2.10,http_request,GET /about,benign
+2026-11-10T09:06:00Z,198.51.100.23,192.0.2.10,http_request,GET /wp-login.php,malicious
+2026-11-10T09:06:01Z,198.51.100.23,192.0.2.10,http_request,GET /.env,malicious
+2026-11-10T09:06:02Z,198.51.100.31,192.0.2.10,http_request,GET /%2e%2e%2fetc/passwd,malicious

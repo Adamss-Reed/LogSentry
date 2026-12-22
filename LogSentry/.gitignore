@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets and local settings
+.env
+.env.*
+*.key
+
+# Generated reports (may contain real IPs and raw log lines)
+reports/
+*_events.json
+*_alerts.json
+*_alerts.csv
+*_parse_errors.json
+*_summary.txt
+*_report.html
+
+# Real captures and logs - only the synthetic samples/ files belong in the repo
+*.pcap
+*.pcapng
+*.cap
+!samples/*.pcap
+*.log
+!samples/*.log
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
